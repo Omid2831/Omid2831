@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://omidomhrrr.vercel.app"><b>🌐 Portfolio</b></a> ·
   <a href="https://www.linkedin.com/in/omid-mhr">LinkedIn</a> ·
-  <a href="https://youtube.com/@omidd2831">YouTube</a> ·
+  <a href="https://www.youtube.com/channel/UCCGjXOKlgNdPrvCIR4LksfQ">YouTube</a> ·
   <a href="mailto:mehrabiomid8282@gmail.com">Email</a>
 </p>
 
